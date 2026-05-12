@@ -1,0 +1,71 @@
+{
+  "@@locale": "en",
+  "appTitle": "Digital Forest Monitoring",
+  "@appTitle": { "description": "The title of the application" },
+
+  "btnLogin": "Login",
+  "@btnLogin": { "description": "Login button label" },
+
+  "btnRegister": "Register",
+  "@btnRegister": { "description": "Register button label" },
+
+  "btnShare": "Share",
+  "@btnShare": { "description": "Share button label" },
+
+  "btnCancel": "Cancel",
+  "@btnCancel": { "description": "Cancel button label" },
+
+  "btnSave": "Save",
+  "@btnSave": { "description": "Save button label" },
+
+  "labelEmail": "Email",
+  "@labelEmail": { "description": "Email field label" },
+
+  "labelPassword": "Password",
+  "@labelPassword": { "description": "Password field label" },
+
+  "labelAlias": "Alias / Name",
+  "@labelAlias": { "description": "Alias or display name field label" },
+
+  "labelDescription": "Description",
+  "@labelDescription": { "description": "Description field label" },
+
+  "labelWatchpoint": "Watchpoint",
+  "@labelWatchpoint": { "description": "Watchpoint label" },
+
+  "labelNdviStatus": "NDVI Status",
+  "@labelNdviStatus": { "description": "NDVI status label" },
+
+  "statusHealthy": "Healthy",
+  "@statusHealthy": { "description": "Vegetation status: healthy" },
+
+  "statusDeclining": "Declining",
+  "@statusDeclining": { "description": "Vegetation status: declining" },
+
+  "statusCritical": "Critical",
+  "@statusCritical": { "description": "Vegetation status: critical / deforested" },
+
+  "feedEmpty": "No posts yet. Be the first to share a finding!",
+  "@feedEmpty": { "description": "Empty state message for the feed" },
+
+  "loadingNdvi": "Loading NDVI analysis...",
+  "@loadingNdvi": { "description": "Loading message for NDVI data" },
+
+  "errorGeneric": "An error occurred. Please try again.",
+  "@errorGeneric": { "description": "Generic error message" },
+
+  "disclaimerKonsesi": "Concession boundary data is for reference only and may not reflect current legal boundaries.",
+  "@disclaimerKonsesi": { "description": "Disclaimer about concession boundary data" },
+
+  "a11yMapPin": "Map pin for watchpoint",
+  "@a11yMapPin": { "description": "Accessibility label for map pin" },
+
+  "a11yNdviSlider": "NDVI time range slider",
+  "@a11yNdviSlider": { "description": "Accessibility label for NDVI date range slider" },
+
+  "a11yFeedCard": "Community finding post card",
+  "@a11yFeedCard": { "description": "Accessibility label for feed post card" },
+
+  "a11yShareButton": "Share this finding to the community feed",
+  "@a11yShareButton": { "description": "Accessibility label for share button" }
+}
